@@ -1,6 +1,3 @@
-Here's the full updated SKILL.md. Since the last version, I made one small cleanup in the opening paragraph of "The Hero": it repeated that the hero is "a headline plus the key numbers", which no longer holds for every header style, so I removed that line. The project copy matches this version.
-
-````markdown
 ---
 name: joy-dashboards
 description: Design clean, premium product dashboards in Masudur Rahman’s (Joy_7480) style. Use for health, fitness, crypto, finance, B2B SaaS, marketing, e-commerce, coaching, and analytics dashboards. Features soft cards, strong hierarchy, content-first layouts, refined typography, and calm micro-interactions. Triggers: "joy style", "joy dashboards", "design like Joy_7480", "make it look like my Dribbble dashboards".
@@ -684,4 +681,3 @@ Motion should be felt more than seen.
 - **States check:** every clickable element has hover, press and focus; lists have skeleton and empty states; motion is ease-out or ease-in-out, 150–300ms, with a reduced-motion fallback.
 - **Copy check:** real names, specific numbers, correct spelling, no placeholder text.
 - **Code check (when building):** all tokens as CSS variables, fonts actually loading (not falling back to system fonts), a single HTML file for prototypes unless asked otherwise.
-````
